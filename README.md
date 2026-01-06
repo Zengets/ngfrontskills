@@ -8,21 +8,22 @@
 
 ```text
 ngfrontskills/
-├── SKILL.md                    # [核心] 技能入口与指令定义
 ├── README.md                   # [本文档] 使用说明
-└── references/                 # [知识库] 详细规范文档
-    ├── project_overview.md     # 项目概览与技术栈
-    ├── component_guide.md      # 组件开发规范 (AutoTable, Form等)
-    ├── business_components.md  # [新增] 业务组件库 (DeviceCard等)
-    ├── chart_guide.md          # [新增] 图表开发规范
-    ├── api_integration.md      # 接口请求与路径规范
-    ├── style_guide.md          # 样式与主题适配规范
-    ├── data_handling.md        # 数据处理与时间格式规范
-    ├── framework_guide.md      # [新增] Umi Max 框架高级指南
-    ├── best_practices.md       # 性能优化与代码风格
-    ├── debugging.md            # [新增] 调试与故障排查
-    ├── git_workflow.md         # [新增] Git 工作流与 Commit 规范
-    └── faq.md                  # 常见问题速查
+└── ngfront/                    # [技能包] Skill 根目录
+    ├── SKILL.md                # [核心] 技能入口与指令定义
+    └── references/             # [知识库] 详细规范文档
+        ├── project_overview.md     # 项目概览与技术栈
+        ├── component_guide.md      # 组件开发规范 (AutoTable, Form等)
+        ├── business_components.md  # [新增] 业务组件库 (DeviceCard等)
+        ├── chart_guide.md          # [新增] 图表开发规范
+        ├── api_integration.md      # 接口请求与路径规范
+        ├── style_guide.md          # 样式与主题适配规范
+        ├── data_handling.md        # 数据处理与时间格式规范
+        ├── framework_guide.md      # [新增] Umi Max 框架高级指南
+        ├── best_practices.md       # 性能优化与代码风格
+        ├── debugging.md            # [新增] 调试与故障排查
+        ├── git_workflow.md         # [新增] Git 工作流与 Commit 规范
+        └── faq.md                  # 常见问题速查
 ```
 
 ## 🚀 如何使用
